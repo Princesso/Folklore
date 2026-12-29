@@ -16,12 +16,13 @@ const CardList = ({users}) => {
    * A map function returns each object in the array and optionally an index
    * Every Array should have a key property in React
    */
-  const cardContainer = users.map((user,index) => {
+  const cardContainer = users.map((user) => {
     return <Card 
-              id={users[index].id} 
-              name={users[index].name} 
-              username={users[index].username} 
-              email={users[index].email}
+              key={user.id}
+              id={user.id} 
+              name={user.name} 
+              username={user.username} 
+              email={user.email}
             /> 
   })
   

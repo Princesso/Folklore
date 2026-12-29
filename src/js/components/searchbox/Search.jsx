@@ -20,7 +20,7 @@ const StyledSearch = styled.div`
 const Search = ({searchChange}) => {
   return (
     <StyledSearch>
-      <input 
+      <input aria-label="Friend's Name" 
       type="search" 
       placeholder="Friend's Name" 
       className="search-box"
