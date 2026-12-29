@@ -4,7 +4,7 @@ import Header from './js/components/header'
 //import {users} from '../src/js/mockdata/users'
 import styled from 'styled-components'
 import SearchButton from '../src/js/components/searchbox'
-import stylesheet from './styles/index.css'
+import './styles/index.css'
 import Scroll from './js/components/scroll'
 import ErrorBoundary from './js/components/error'
 
