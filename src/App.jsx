@@ -1,4 +1,4 @@
-import React, { Component } from 'react';
+import { Component } from 'react';
 import CardList from './js/components/card/CardList'
 import Header from './js/components/header'
 import styled from 'styled-components'

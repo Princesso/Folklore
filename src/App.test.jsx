@@ -1,4 +1,3 @@
-import React from 'react';
 import { render, screen, fireEvent, cleanup, waitFor } from '@testing-library/react';
 import App from './App';
 import { users } from './js/mockdata/users';
