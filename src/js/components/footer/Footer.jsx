@@ -1,7 +1,6 @@
-import React from 'react'
 import styled from 'styled-components'
 
-StyledFooter = styled.div`
+const StyledFooter = styled.div`
 
 `
 
